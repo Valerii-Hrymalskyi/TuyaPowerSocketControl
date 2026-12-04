@@ -1,0 +1,12 @@
+*__pycache__*
+
+# The project's Python is installed, not committed: Utils/Bin/Windows/install.cmd runs Python3/install.ps1, which puts
+# it into Python3/ beside itself (Utils/Bin/README.md). Only that script and its requirements.txt are in git; .new/
+# and .old/ there are its swap folders, left behind only by an interrupted run.
+Utils/Bin/Windows/Python3/*
+!Utils/Bin/Windows/Python3/install.ps1
+!Utils/Bin/Windows/Python3/requirements.txt
+
+# The sockets' local keys: a key lets anyone on the LAN control the socket. devices.example.json shows the format.
+devices.json
+.venv/

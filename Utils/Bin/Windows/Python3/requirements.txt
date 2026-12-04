@@ -1,0 +1,24 @@
+# The packages of the project's Python, installed into this folder by install.ps1 beside this file, each wheel checked
+# against the SHA-256 pinned here (pip --require-hashes --only-binary :all:). The hashes are those of the wheels pip
+# takes on Windows x64 for CPython 3.15, cross-checked with PyPI's JSON API on 2026-12-04: cffi and charset-normalizer
+# are per Python version, cryptography is an abi3 wheel, the rest pure. Any change to this file makes install.ps1
+# reinstall the interpreter on its next run.
+
+# tuya.py: the Tuya local protocol (3.1-3.5) over TCP 6668 and the UDP discovery
+tinytuya==1.21.2 --hash=sha256:edac1dc9726713d4f6a7fc0c31ca4e24860b9901f2a99911390d192b6a9737bb
+cryptography==51.0.1 --hash=sha256:68713d40dab5766a3549bd8b1d07e9aa0ba268c149cf72e2e6f074f095dc6104
+cffi==2.1.1 --hash=sha256:e6e8cff14d6fb0be70a09c0bdc58096f501952d04624ebf867e0e56da2df8960
+pycparser==3.12 --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e
+colorama==0.4.6 --hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6
+
+# tuya.py getkeys: Tuya's own SDK for the Smart Life QR login, which lists the account's devices with their local keys
+tuya-device-sharing-sdk==0.2.15 --hash=sha256:415ef070c7b6059f9df97b0f89462d5834af99115f2c6a548c888658cf23e420
+paho-mqtt==2.2.0 --hash=sha256:3243630f7c2b05f71d1de8c6f59865eb04d3a59ae8c866e92377faed6753db4d
+qrcode==8.2 --hash=sha256:16e64e0716c14960108e85d853062c9e8bba5ca8252c0b4d0231b9df4060ff4f
+
+# requests and its own dependencies (tinytuya's cloud calls, the SDK)
+requests==2.34.2 --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0
+urllib3==2.8.0 --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3
+idna==3.21 --hash=sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7
+charset-normalizer==3.5.3 --hash=sha256:2978c799237eb66619d8951d2ab7efd317414cb6682160e05614ce1c8b5c905f
+certifi==2026.11.20 --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f
